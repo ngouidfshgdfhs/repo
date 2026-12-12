@@ -1,0 +1,20 @@
+Origin: WA Modern
+Label: WA Modern
+Suite: stable
+Version: 1.0
+Codename: wamodern
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: WA Modern - WhatsApp client for iOS 11-15
+MD5Sum:
+ 28ff2087895fed7178df2458b0884b8b 969 Packages
+ 58c5488151a0e0fc0dce82763e0ec3d8 480 Packages.gz
+ 6ec1b2cb745226117f02558a3c11b84e 566 Packages.bz2
+SHA1:
+ c6e1388ff7491605638d4b1bd8588dfcf584ab59 969 Packages
+ 90ef917e5fc5a4284981328390c3c4d0bcea3415 480 Packages.gz
+ 76092dbac15989ce9f8a57f6dac7954e9c49a5a3 566 Packages.bz2
+SHA256:
+ a263c95381fc008a459e90be2d7d9377c60386bd9101f67a3fb9cfc3235f72c7 969 Packages
+ ad577f1d5965ace73c701652f95aa97f5ca1f753d45919ff7a6cf18fed1f57c6 480 Packages.gz
+ 4a35716ebb9840cddc6e6c667788a2321989583732525eaa6d1fcedbfe3fdb19 566 Packages.bz2

@@ -1,0 +1,30 @@
+Package: com.example.wamodern
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: You <you@example.com>
+Installed-Size: 38356
+Filename: debs/WAModern-rootful.deb
+Size: 16213028
+MD5sum: f71149d29ab1c49295b927a91a80c553
+SHA1: cba3f7fcce9470e08584173e3e8794ccbbd41188
+SHA256: 35edeaa02f5a61a78bc40ef2475563ecd830aec6fa65e605864cab19dc20bc26
+Section: Applications
+Description: WhatsApp client for iOS 11 to 15, talks to a WA Classic bridge
+Author: You <you@example.com>
+Name: WA Modern
+
+Package: com.example.wamodern
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: You <you@example.com>
+Installed-Size: 38356
+Filename: debs/WAModern-rootless.deb
+Size: 16213160
+MD5sum: c0d5a4923153e35e09b00b6f48c5f12d
+SHA1: 580c798a9d031fe7ce2560481fd116f1ee9dda77
+SHA256: 2096f1a1e54acd096671de89e2405cf6c0a973535755c8adde0688c2444dc8d0
+Section: Applications
+Description: WhatsApp client for iOS 11 to 15, talks to a WA Classic bridge
+Author: You <you@example.com>
+Name: WA Modern
+
